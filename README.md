@@ -1,7 +1,7 @@
 # 🚔 PatrolIQ - Smart Safety Analytics Platform
 
 ### 🌐 Domain: Public Safety and Urban Analytics  
-**Developed by:** Yogesh Kumar V  
+**Developed by:** Vikaas SR  
 **Tech Stack:** Python | Streamlit | Machine Learning | MLflow | Plotly | Folium | UMAP | HDBSCAN  
 
 ---
@@ -224,7 +224,7 @@ streamlit run src/app/🏠_Home.py
 ## ☁️ Streamlit Cloud Deployment
 
 The live app is available at:  
-🔗 **https://<Yogesh-Venkat>-PatrolIQ.streamlit.app**
+🔗 **https://<Vikaas161>-PatrolIQ.streamlit.app**
 
 Deployed directly from GitHub with **auto-rebuild CI/CD**.
 
